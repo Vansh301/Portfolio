@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vansh Patel - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            light: '#4ade80',
+                            DEFAULT: '#22c55e',
+                            dark: '#16a34a',
+                        },
+                        secondary: {
+                            light: '#a5f3fc',
+                            DEFAULT: '#06b6d4',
+                            dark: '#0891b2',
+                        },
+                        accent: {
+                            light: '#fef08a',
+                            DEFAULT: '#facc15',
+                            dark: '#ca8a04',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const sections = document.querySelectorAll("section");
+            sections.forEach(section => {
+                section.classList.add("opacity-0", "transition-opacity", "duration-1000");
+                setTimeout(() => section.classList.remove("opacity-0"), 500);
+            });
+        });
+    </script>
+</head>
+<body class="bg-gradient-to-r from-emerald-900 via-teal-800 to-cyan-900 text-white min-h-screen">
+    <header class="bg-gradient-to-r from-emerald-800 to-cyan-800 text-white py-4 shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center px-4">
+            <h1 class="text-2xl font-bold">Vansh Patel</h1>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#about" class="hover:text-accent transition-colors duration-300">About</a></li>
+                    <li><a href="#education" class="hover:text-accent transition-colors duration-300">Education</a></li>
+                    <li><a href="#skills" class="hover:text-accent transition-colors duration-300">Skills</a></li>
+                    <li><a href="#projects" class="hover:text-accent transition-colors duration-300">Projects</a></li>
+                    <li><a href="#contact" class="hover:text-accent transition-colors duration-300">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="about" class="container mx-auto py-16 px-4 text-center">
+        <h2 class="text-4xl font-bold mb-6 text-accent">About Me</h2>
+        <div class="max-w-3xl mx-auto">
+            <p class="mt-4 text-lg leading-relaxed">
+                Welcome to my Portfolio! My name is Vansh Patel and I am a dedicated Information Technology student with a passion for problem-solving, innovation and technology. This Portfolio is a reflection of my journey and experiences that shape my expertise.
+            </p>
+        </div>
+    </section>
+
+    <section id="education" class="bg-gradient-to-r from-emerald-950 to-cyan-950 py-16 px-4">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-10 text-accent">Education</h2>
+            <div class="max-w-2xl mx-auto bg-white/10 rounded-xl p-8 backdrop-blur-sm shadow-xl">
+                <p class="text-2xl font-semibold text-primary-light">Bachelor's of Technology in Information Technology</p>
+                <p class="text-lg mt-2">Silver Oak University, 2022 - 2026</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-16 px-4">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-10 text-accent">Skills</h2>
+            <div class="mt-6 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
+                <span class="bg-white/10 py-3 px-4 rounded-lg shadow-md backdrop-blur-sm hover:bg-white/20 transition duration-300">HTML</span>
+                <span class="bg-white/10 py-3 px-4 rounded-lg shadow-md backdrop-blur-sm hover:bg-white/20 transition duration-300">CSS</span>
+                <span class="bg-white/10 py-3 px-4 rounded-lg shadow-md backdrop-blur-sm hover:bg-white/20 transition duration-300">JavaScript</span>
+                <span class="bg-white/10 py-3 px-4 rounded-lg shadow-md backdrop-blur-sm hover:bg-white/20 transition duration-300">Tailwind CSS</span>
+                <span class="bg-white/10 py-3 px-4 rounded-lg shadow-md backdrop-blur-sm hover:bg-white/20 transition duration-300">React</span>
+                <span class="bg-white/10 py-3 px-4 rounded-lg shadow-md backdrop-blur-sm hover:bg-white/20 transition duration-300">Node.js</span>
+                <span class="bg-white/10 py-3 px-4 rounded-lg shadow-md backdrop-blur-sm hover:bg-white/20 transition duration-300">Python</span>
+                <span class="bg-white/10 py-3 px-4 rounded-lg shadow-md backdrop-blur-sm hover:bg-white/20 transition duration-300">Machine Learning</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="bg-gradient-to-r from-emerald-950 to-cyan-950 py-16 px-4">
+        <div class="container mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-10 text-accent">Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="bg-white/10 p-8 rounded-xl shadow-xl backdrop-blur-sm hover:transform hover:scale-105 transition-all duration-300">
+                    <h3 class="text-2xl font-semibold text-primary-light">Amazon Clone</h3>
+                    <p class="mt-4">A full-featured e-commerce platform inspired by Amazon, built with modern web technologies.</p>
+                </div>
+                
+                <div class="bg-white/10 p-8 rounded-xl shadow-xl backdrop-blur-sm hover:transform hover:scale-105 transition-all duration-300">
+                    <h3 class="text-2xl font-semibold text-primary-light">AI/ML Projects</h3>
+                    <p class="mt-4">Various machine learning and artificial intelligence projects developed under Sparks to Ideas initiative.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container mx-auto py-16 px-4 text-center">
+        <h2 class="text-4xl font-bold mb-6 text-accent">Contact</h2>
+        <p class="mt-4 text-lg max-w-2xl mx-auto">Feel free to reach out via email or connect with me on social media. I'm always open to discussing new projects and opportunities.</p>
+        <div class="mt-8 space-y-4">
+            <a href="https://www.linkedin.com/in/vansh-patel-ba4991313" target="_blank" class="inline-block text-primary-light hover:text-accent transition-colors duration-300 text-lg mr-6">
+                <i class="fab fa-linkedin mr-2"></i>LinkedIn
+            </a>
+            <a href="https://github.com/Vanshpatel3010" target="_blank" class="inline-block text-primary-light hover:text-accent transition-colors duration-300 text-lg">
+                <i class="fab fa-github mr-2"></i>GitHub
+            </a>
+            <p class="text-lg mt-4">
+                <i class="far fa-envelope mr-2"></i>
+                <a href="mailto:vansh3010patel@gmail.com" class="text-primary-light hover:text-accent transition-colors duration-300">vansh3010patel@gmail.com</a>
+            </p>
+        </div>
+        <button class="mt-8 bg-accent hover:bg-accent-dark text-emerald-900 font-bold py-3 px-6 rounded-full transition-colors duration-300 transform hover:scale-105">Get in Touch</button>
+    </section>
+
+    <footer class="bg-gradient-to-r from-emerald-900 to-cyan-900 text-white text-center py-6 mt-12">
+        <div class="container mx-auto px-4">
+            <p>&copy; 2024 Vansh Patel. All rights reserved.</p>
+            <p class="mt-2 text-sm text-emerald-300">Designed with 💚 and modern web technologies</p>
+        </div>
+    </footer>
+
+    <!-- Font Awesome for icons -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+</body>
+</html>
